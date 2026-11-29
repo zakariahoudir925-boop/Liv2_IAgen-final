@@ -1,0 +1,184 @@
+{
+  "status": "executed",
+  "engine": "Tesseract",
+  "pages": 25,
+  "ocr_characters": 21128,
+  "elapsed_seconds": 45.409,
+  "pages_detail": [
+    {
+      "document": "eot_crane_operation.pdf",
+      "page": 3,
+      "native_chars": 0,
+      "ocr_chars": 0,
+      "status": "executed"
+    },
+    {
+      "document": "eot_crane_operation.pdf",
+      "page": 5,
+      "native_chars": 0,
+      "ocr_chars": 72,
+      "status": "executed"
+    },
+    {
+      "document": "eot_crane_operation.pdf",
+      "page": 6,
+      "native_chars": 0,
+      "ocr_chars": 100,
+      "status": "executed"
+    },
+    {
+      "document": "wind_generation_reference.pdf",
+      "page": 3,
+      "native_chars": 0,
+      "ocr_chars": 0,
+      "status": "executed"
+    },
+    {
+      "document": "ABB_IRB_1520_PS_52.pdf",
+      "page": 50,
+      "native_chars": 0,
+      "ocr_chars": 0,
+      "status": "executed"
+    },
+    {
+      "document": "ABB_IRB_1520_PS_52.pdf",
+      "page": 51,
+      "native_chars": 0,
+      "ocr_chars": 0,
+      "status": "executed"
+    },
+    {
+      "document": "ABB_RoboStudio_462.pdf",
+      "page": 460,
+      "native_chars": 0,
+      "ocr_chars": 0,
+      "status": "executed"
+    },
+    {
+      "document": "ABB_RoboStudio_462.pdf",
+      "page": 461,
+      "native_chars": 0,
+      "ocr_chars": 0,
+      "status": "executed"
+    },
+    {
+      "document": "MANIU_112.pdf",
+      "page": 2,
+      "native_chars": 0,
+      "ocr_chars": 0,
+      "status": "executed"
+    },
+    {
+      "document": "MANIU_112.pdf",
+      "page": 4,
+      "native_chars": 0,
+      "ocr_chars": 0,
+      "status": "executed"
+    },
+    {
+      "document": "MANIU_112.pdf",
+      "page": 111,
+      "native_chars": 0,
+      "ocr_chars": 0,
+      "status": "executed"
+    },
+    {
+      "document": "Uni_Robots_260.pdf",
+      "page": 2,
+      "native_chars": 0,
+      "ocr_chars": 0,
+      "status": "executed"
+    },
+    {
+      "document": "Uni_Robots_260.pdf",
+      "page": 16,
+      "native_chars": 0,
+      "ocr_chars": 0,
+      "status": "executed"
+    },
+    {
+      "document": "Uni_Robots_260.pdf",
+      "page": 100,
+      "native_chars": 0,
+      "ocr_chars": 0,
+      "status": "executed"
+    },
+    {
+      "document": "Uni_Robots_260.pdf",
+      "page": 226,
+      "native_chars": 0,
+      "ocr_chars": 0,
+      "status": "executed"
+    },
+    {
+      "document": "annexe_vanagon_manual_130.pdf",
+      "page": 1,
+      "native_chars": 0,
+      "ocr_chars": 177,
+      "status": "executed"
+    },
+    {
+      "document": "annexe_vanagon_manual_130.pdf",
+      "page": 19,
+      "native_chars": 0,
+      "ocr_chars": 5062,
+      "status": "executed"
+    },
+    {
+      "document": "annexe_vanagon_manual_30.pdf",
+      "page": 1,
+      "native_chars": 0,
+      "ocr_chars": 177,
+      "status": "executed"
+    },
+    {
+      "document": "annexe_vanagon_manual_30.pdf",
+      "page": 19,
+      "native_chars": 0,
+      "ocr_chars": 5062,
+      "status": "executed"
+    },
+    {
+      "document": "annexe_vanagon_manual_70.pdf",
+      "page": 1,
+      "native_chars": 0,
+      "ocr_chars": 177,
+      "status": "executed"
+    },
+    {
+      "document": "annexe_vanagon_manual_70.pdf",
+      "page": 19,
+      "native_chars": 0,
+      "ocr_chars": 5062,
+      "status": "executed"
+    },
+    {
+      "document": "annexe_vanagon_manual_full.pdf",
+      "page": 1,
+      "native_chars": 0,
+      "ocr_chars": 177,
+      "status": "executed"
+    },
+    {
+      "document": "annexe_vanagon_manual_full.pdf",
+      "page": 19,
+      "native_chars": 0,
+      "ocr_chars": 5062,
+      "status": "executed"
+    },
+    {
+      "document": "e_series_361.pdf",
+      "page": 3,
+      "native_chars": 0,
+      "ocr_chars": 0,
+      "status": "executed"
+    },
+    {
+      "document": "vehicle_repair_guide.pdf",
+      "page": 6,
+      "native_chars": 0,
+      "ocr_chars": 0,
+      "status": "executed"
+    }
+  ]
+}

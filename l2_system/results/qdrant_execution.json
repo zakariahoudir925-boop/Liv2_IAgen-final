@@ -1,0 +1,40 @@
+{
+  "status": "executed",
+  "mode": "qdrant_local_memory",
+  "collection": "maintidoc_l2",
+  "points": 9279,
+  "query": "code défaut variateur alarme",
+  "acl_group": "techniciens_automatismes",
+  "results": [
+    {
+      "score": 0.29232,
+      "document_id": "abb_acs_99",
+      "page": 6,
+      "chunk_id": "abb_acs_99_p6_c1"
+    },
+    {
+      "score": 0.28868,
+      "document_id": "abb_acs_99",
+      "page": 6,
+      "chunk_id": "abb_acs_99_p6_c2"
+    },
+    {
+      "score": 0.24523,
+      "document_id": "siemens_864",
+      "page": 855,
+      "chunk_id": "siemens_864_p855_c1"
+    },
+    {
+      "score": 0.2188,
+      "document_id": "siemens_864",
+      "page": 172,
+      "chunk_id": "siemens_864_p172_c3"
+    },
+    {
+      "score": 0.20851,
+      "document_id": "wind_generation_reference",
+      "page": 68,
+      "chunk_id": "wind_generation_reference_p68_c1"
+    }
+  ]
+}

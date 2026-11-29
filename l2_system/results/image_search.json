@@ -1,0 +1,28 @@
+{
+  "status": "executed",
+  "mode": "image_descriptor_baseline",
+  "query_image": "abb_acs_99_p1.png",
+  "results": [
+    {
+      "distance": 0.0,
+      "image": "abb_acs_99_p1.png"
+    },
+    {
+      "distance": 3.391,
+      "image": "om_generic_online_manual_for_v5_p1.png"
+    },
+    {
+      "distance": 3.496,
+      "image": "abb_robostudio_462_p1.png"
+    },
+    {
+      "distance": 3.809,
+      "image": "abb_irb_1520_ps_52_p1.png"
+    },
+    {
+      "distance": 6.045,
+      "image": "thermography_table_2_p1.png"
+    }
+  ],
+  "note": "Baseline visuel par histogramme moyen; ce n’est pas un encodeur texte-image sémantique."
+}

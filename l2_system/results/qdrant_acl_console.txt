@@ -1,0 +1,27 @@
+{
+  "status": "executed",
+  "checks": [
+    {
+      "id": "ACL-Q-01",
+      "group": "techniciens_robots",
+      "forbidden_family": "automates_et_variateurs",
+      "pass": true
+    },
+    {
+      "id": "ACL-Q-02",
+      "group": "techniciens_automatismes",
+      "forbidden_family": "robots_industriels",
+      "pass": true
+    },
+    {
+      "id": "ACL-Q-03",
+      "group": "responsables",
+      "pass": true
+    }
+  ],
+  "returned_counts": {
+    "techniciens_robots": 20,
+    "techniciens_automatismes": 20,
+    "responsables": 20
+  }
+}

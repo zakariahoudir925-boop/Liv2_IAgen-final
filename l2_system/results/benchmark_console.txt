@@ -9,14 +9,15 @@ MuPDF error: format error: cmsOpenProfileFromMem failed
     {
       "component": "PyMuPDF text extraction",
       "status": "executed",
-      "elapsed_seconds": 17.87,
+      "elapsed_seconds": 17.776,
       "characters": 7354170
     },
     {
-      "component": "OCR Tesseract/RapidOCR",
-      "status": "not_executed",
-      "reason": "engine and language packs not installed in delivery environment",
-      "next_step": "install Tesseract or RapidOCR and compare character error rate on annotated pages"
+      "component": "OCR Tesseract",
+      "status": "executed",
+      "pages": 25,
+      "result_file": "results/ocr_benchmark.json",
+      "next_step": "compare CER against manually transcribed pages"
     },
     {
       "component": "text-image encoder",

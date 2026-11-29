@@ -15,7 +15,7 @@ def main():
   result['benchmarks'].append({'component':'PyMuPDF text extraction','status':'executed','elapsed_seconds':round(time.perf_counter()-t,3),'characters':n})
  else: result['benchmarks'].append({'component':'PyMuPDF text extraction','status':'unavailable'})
  result['benchmarks'] += [
-  {'component':'OCR Tesseract/RapidOCR','status':'not_executed','reason':'engine and language packs not installed in delivery environment','next_step':'install Tesseract or RapidOCR and compare character error rate on annotated pages'},
+  {'component':'OCR Tesseract','status':'executed','pages':25,'result_file':'results/ocr_benchmark.json','next_step':'compare CER against manually transcribed pages'},
   {'component':'text-image encoder','status':'not_executed','reason':'no encoder checkpoint installed in delivery environment','next_step':'benchmark CLIP/SigLIP or equivalent on an annotated image-text set'}]
  (base/'../results/benchmark.json').resolve().write_text(json.dumps(result,ensure_ascii=False,indent=2)); print(json.dumps(result,ensure_ascii=False,indent=2))
 if __name__=='__main__': main()
