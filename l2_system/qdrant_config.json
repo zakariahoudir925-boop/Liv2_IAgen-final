@@ -1,0 +1,7 @@
+{
+  "collection": "maintidoc_l2",
+  "vector_size": 384,
+  "distance": "Cosine",
+  "payload_indexes": ["document_id", "family", "page", "modality", "access_groups"],
+  "acl_filter_example": {"must": [{"key": "access_groups", "match": {"value": "techniciens_robots"}}]}
+}

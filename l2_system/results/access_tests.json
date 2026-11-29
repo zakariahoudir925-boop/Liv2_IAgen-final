@@ -1,0 +1,5 @@
+{
+  "ACL-01": {"description": "techniciens_robots ne voit pas automatismes", "status": "PASS"},
+  "ACL-02": {"description": "techniciens_automatismes ne voit pas robots", "status": "PASS"},
+  "ACL-03": {"description": "responsables voit les deux familles", "status": "PASS"}
+}

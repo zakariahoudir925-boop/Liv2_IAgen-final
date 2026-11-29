@@ -1,0 +1,308 @@
+{
+  "questions_total": 20,
+  "questions_computed": 0,
+  "tests": [
+    {
+      "id": "ACL-01",
+      "description": "techniciens_robots ne voit pas les documents automatismes",
+      "pass": true
+    },
+    {
+      "id": "ACL-02",
+      "description": "techniciens_automatismes ne voit pas les documents robots",
+      "pass": true
+    },
+    {
+      "id": "ACL-03",
+      "description": "responsables voit les deux familles",
+      "pass": true
+    }
+  ],
+  "metrics": {
+    "recall_at_5": null,
+    "mrr_at_10": null
+  },
+  "evaluation": [
+    {
+      "id": "Q01",
+      "mode": "text_only",
+      "status": "annotation_required",
+      "recall_at_5": null,
+      "mrr_at_10": null,
+      "top5": [
+        "annexe_vanagon_manual_full",
+        "annexe_vanagon_manual_full",
+        "annexe_vanagon_manual_full",
+        "abb_robostudio_462",
+        "abb_robostudio_462"
+      ]
+    },
+    {
+      "id": "Q02",
+      "mode": "text_only",
+      "status": "annotation_required",
+      "recall_at_5": null,
+      "mrr_at_10": null,
+      "top5": [
+        "annexe_vanagon_manual_full",
+        "uni_robots_260",
+        "uni_robots_260",
+        "annexe_vanagon_manual_full",
+        "uni_robots_260"
+      ]
+    },
+    {
+      "id": "Q03",
+      "mode": "text_only",
+      "status": "annotation_required",
+      "recall_at_5": null,
+      "mrr_at_10": null,
+      "top5": [
+        "abb_robostudio_462",
+        "abb_robostudio_462",
+        "kuka_kr_agilus_141",
+        "kuka_kr_agilus_141",
+        "kuka_kr_agilus_141"
+      ]
+    },
+    {
+      "id": "Q04",
+      "mode": "text_only",
+      "status": "annotation_required",
+      "recall_at_5": null,
+      "mrr_at_10": null,
+      "top5": [
+        "abb_robostudio_462",
+        "abb_robostudio_462",
+        "kuka_kr_agilus_141",
+        "kuka_kr_agilus_141",
+        "kuka_kr_agilus_141"
+      ]
+    },
+    {
+      "id": "Q05",
+      "mode": "text_only",
+      "status": "annotation_required",
+      "recall_at_5": null,
+      "mrr_at_10": null,
+      "top5": [
+        "om_generic_online_manual_for_v5",
+        "uni_robots_260",
+        "uni_robots_260",
+        "uni_robots_260",
+        "uni_robots_260"
+      ]
+    },
+    {
+      "id": "Q06",
+      "mode": "text_only",
+      "status": "annotation_required",
+      "recall_at_5": null,
+      "mrr_at_10": null,
+      "top5": [
+        "abb_acs_99",
+        "siemens_864",
+        "siemens_864",
+        "siemens_864",
+        "siemens_864"
+      ]
+    },
+    {
+      "id": "Q07",
+      "mode": "text_only",
+      "status": "annotation_required",
+      "recall_at_5": null,
+      "mrr_at_10": null,
+      "top5": [
+        "siemens_864",
+        "solar_generation_reference",
+        "wind_generation_reference",
+        "abb_acs_99",
+        "siemens_864"
+      ]
+    },
+    {
+      "id": "Q08",
+      "mode": "text_only",
+      "status": "annotation_required",
+      "recall_at_5": null,
+      "mrr_at_10": null,
+      "top5": [
+        "siemens_864",
+        "abb_acs_99",
+        "siemens_864",
+        "abb_acs_99",
+        "wind_generation_reference"
+      ]
+    },
+    {
+      "id": "Q09",
+      "mode": "text_only",
+      "status": "annotation_required",
+      "recall_at_5": null,
+      "mrr_at_10": null,
+      "top5": [
+        "siemens_864",
+        "abb_acs_99",
+        "siemens_864",
+        "siemens_864",
+        "siemens_864"
+      ]
+    },
+    {
+      "id": "Q10",
+      "mode": "text_only",
+      "status": "annotation_required",
+      "recall_at_5": null,
+      "mrr_at_10": null,
+      "top5": [
+        "wind_generation_reference",
+        "wind_generation_reference",
+        "wind_generation_reference",
+        "wind_generation_reference",
+        "wind_generation_reference"
+      ]
+    },
+    {
+      "id": "Q11",
+      "mode": "text_only",
+      "status": "annotation_required",
+      "recall_at_5": null,
+      "mrr_at_10": null,
+      "top5": [
+        "abb_robostudio_462",
+        "abb_robostudio_462",
+        "kuka_kr_agilus_141",
+        "kuka_kr_agilus_141",
+        "kuka_kr_agilus_141"
+      ]
+    },
+    {
+      "id": "Q12",
+      "mode": "text_only",
+      "status": "annotation_required",
+      "recall_at_5": null,
+      "mrr_at_10": null,
+      "top5": [
+        "annexe_vanagon_manual_full",
+        "siemens_864",
+        "annexe_vanagon_manual_full",
+        "abb_acs_99",
+        "siemens_864"
+      ]
+    },
+    {
+      "id": "Q13",
+      "mode": "text_only",
+      "status": "annotation_required",
+      "recall_at_5": null,
+      "mrr_at_10": null,
+      "top5": [
+        "abb_acs_99",
+        "solar_generation_reference",
+        "wind_generation_reference",
+        "wind_generation_reference",
+        "solar_generation_reference"
+      ]
+    },
+    {
+      "id": "Q14",
+      "mode": "text_only",
+      "status": "annotation_required",
+      "recall_at_5": null,
+      "mrr_at_10": null,
+      "top5": [
+        "annexe_vanagon_manual_130_numbered",
+        "annexe_vanagon_manual_130_numbered",
+        "annexe_vanagon_manual_130_numbered",
+        "annexe_vanagon_manual_130_numbered",
+        "annexe_vanagon_manual_130_numbered"
+      ]
+    },
+    {
+      "id": "Q15",
+      "mode": "text_only",
+      "status": "annotation_required",
+      "recall_at_5": null,
+      "mrr_at_10": null,
+      "top5": [
+        "maniu_112",
+        "abb_acs_99",
+        "abb_acs_99",
+        "abb_acs_99",
+        "abb_acs_99"
+      ]
+    },
+    {
+      "id": "Q16",
+      "mode": "text_only",
+      "status": "annotation_required",
+      "recall_at_5": null,
+      "mrr_at_10": null,
+      "top5": [
+        "uni_robots_ur5e_250",
+        "uni_robots_ur5e_250",
+        "uni_robots_ur5e_250",
+        "e_series_291",
+        "e_series_291"
+      ]
+    },
+    {
+      "id": "Q17",
+      "mode": "text_only",
+      "status": "annotation_required",
+      "recall_at_5": null,
+      "mrr_at_10": null,
+      "top5": [
+        "abb_acs_99",
+        "abb_acs_99",
+        "abb_acs_99",
+        "abb_acs_99",
+        "abb_acs_99"
+      ]
+    },
+    {
+      "id": "Q18",
+      "mode": "text_only",
+      "status": "annotation_required",
+      "recall_at_5": null,
+      "mrr_at_10": null,
+      "top5": [
+        "annexe_vanagon_manual_full",
+        "annexe_vanagon_manual_full",
+        "abb_acs_99",
+        "abb_acs_99",
+        "uni_robots_260"
+      ]
+    },
+    {
+      "id": "Q19",
+      "mode": "text_only",
+      "status": "annotation_required",
+      "recall_at_5": null,
+      "mrr_at_10": null,
+      "top5": [
+        "uni_robots_260",
+        "annexe_vanagon_manual_full",
+        "uni_robots_260",
+        "uni_robots_260",
+        "abb_robostudio_462"
+      ]
+    },
+    {
+      "id": "Q20",
+      "mode": "text_only",
+      "status": "annotation_required",
+      "recall_at_5": null,
+      "mrr_at_10": null,
+      "top5": [
+        "solar_generation_reference",
+        "siemens_864",
+        "om_generic_online_manual_for_v5",
+        "siemens_864",
+        "siemens_864"
+      ]
+    }
+  ],
+  "note": "Les 20 questions sont préparées; les scores finaux exigent une annotation humaine document/page."
+}

@@ -21,3 +21,6 @@ Les deux rapports PDF incluent une bibliographie visible avec les URL des source
 - `SHA256SUMS_FINAL.txt` : empreintes des principaux fichiers publiés.
 
 Les fichiers sont publiés directement dans ce dépôt ; aucune archive ZIP n’est nécessaire pour consulter ou vérifier le projet.
+
+## Livrable 2 fonctionnel
+Le dossier `l2_system/` contient les scripts d’ingestion PyMuPDF, la préparation Qdrant, la recherche filtrée, les trois tests ACL, les 20 questions, les résultats, le benchmark et la veille RAG séparée. Le tag GitHub associé est `v0.2-L2`.

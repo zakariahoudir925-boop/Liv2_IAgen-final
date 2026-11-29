@@ -1,0 +1,362 @@
+[
+  {
+    "document_id": "abb_acs_99",
+    "source": "corpus/documents/famille_automatisation/ABB_ACS_99.pdf",
+    "family": "automates_et_variateurs",
+    "pages": 99,
+    "sha256": "61938b8008fec82db9a293130c7331da00fdb510431b1ac65ab4a6b2e8db8bd3",
+    "ocr_candidates": 0,
+    "access_groups": [
+      "techniciens_automatismes",
+      "responsables"
+    ]
+  },
+  {
+    "document_id": "siemens_864",
+    "source": "corpus/documents/famille_automatisation/Siemens_864.pdf",
+    "family": "automates_et_variateurs",
+    "pages": 864,
+    "sha256": "67c7c3ece565202b5b26153d0dd9d4c36c487c6de625ce336e382625ca85d0b8",
+    "ocr_candidates": 0,
+    "access_groups": [
+      "techniciens_automatismes",
+      "responsables"
+    ]
+  },
+  {
+    "document_id": "eot_crane_operation",
+    "source": "corpus/documents/famille_automatisation/eot_crane_operation.pdf",
+    "family": "automates_et_variateurs",
+    "pages": 10,
+    "sha256": "7fe98d53555b4c34d0378936eb163c6ec84a6e2fe63fff57cc57e43305fd702c",
+    "ocr_candidates": 3,
+    "access_groups": [
+      "techniciens_automatismes",
+      "responsables"
+    ]
+  },
+  {
+    "document_id": "metropt_data_description",
+    "source": "corpus/documents/famille_automatisation/metropt_data_description.pdf",
+    "family": "automates_et_variateurs",
+    "pages": 3,
+    "sha256": "b00fac0e8899854078309bef4adaa480d82ecf14dc81c5097c3646973e824127",
+    "ocr_candidates": 0,
+    "access_groups": [
+      "techniciens_automatismes",
+      "responsables"
+    ]
+  },
+  {
+    "document_id": "preventive_predictive_maintenance",
+    "source": "corpus/documents/famille_automatisation/preventive_predictive_maintenance.pdf",
+    "family": "automates_et_variateurs",
+    "pages": 8,
+    "sha256": "e74f2a258df8095ebb64c1748f76b901c0b66fb914a1f0f23d48357024bb32f4",
+    "ocr_candidates": 0,
+    "access_groups": [
+      "techniciens_automatismes",
+      "responsables"
+    ]
+  },
+  {
+    "document_id": "solar_generation_reference",
+    "source": "corpus/documents/famille_automatisation/solar_generation_reference.pdf",
+    "family": "automates_et_variateurs",
+    "pages": 44,
+    "sha256": "8e67e6bd94f1a2f9174e92fe248bf1f1b8ce9fc80df2a1b96435a4130ce1b413",
+    "ocr_candidates": 0,
+    "access_groups": [
+      "techniciens_automatismes",
+      "responsables"
+    ]
+  },
+  {
+    "document_id": "thermography_table_1",
+    "source": "corpus/documents/famille_automatisation/thermography_table_1.pdf",
+    "family": "automates_et_variateurs",
+    "pages": 1,
+    "sha256": "6af32f83542a74f235eaafa8375b7858ee13c223347302759b6b13fbe0fcedbc",
+    "ocr_candidates": 0,
+    "access_groups": [
+      "techniciens_automatismes",
+      "responsables"
+    ]
+  },
+  {
+    "document_id": "thermography_table_2",
+    "source": "corpus/documents/famille_automatisation/thermography_table_2.pdf",
+    "family": "automates_et_variateurs",
+    "pages": 1,
+    "sha256": "049720de1f7cec98797cb2b3f729017748778ee2975993511eb3dc859d2a8f1b",
+    "ocr_candidates": 0,
+    "access_groups": [
+      "techniciens_automatismes",
+      "responsables"
+    ]
+  },
+  {
+    "document_id": "wind_generation_reference",
+    "source": "corpus/documents/famille_automatisation/wind_generation_reference.pdf",
+    "family": "automates_et_variateurs",
+    "pages": 73,
+    "sha256": "bdfb1b6fc4ca407a5c367afda348f23e2518592983f1c4f6f7a21876a13e592d",
+    "ocr_candidates": 1,
+    "access_groups": [
+      "techniciens_automatismes",
+      "responsables"
+    ]
+  },
+  {
+    "document_id": "abb_irb_1520_ps_52",
+    "source": "corpus/documents/famille_robots/ABB_IRB_1520_PS_52.pdf",
+    "family": "robots_industriels",
+    "pages": 52,
+    "sha256": "5ab74396d55929913da06d8452e4ed18c94aaada54396ffa7faecbecea5c9d98",
+    "ocr_candidates": 2,
+    "access_groups": [
+      "techniciens_robots",
+      "responsables"
+    ]
+  },
+  {
+    "document_id": "abb_robostudio_462",
+    "source": "corpus/documents/famille_robots/ABB_RoboStudio_462.pdf",
+    "family": "robots_industriels",
+    "pages": 462,
+    "sha256": "dd8fbbf6f09d9ba060a6e7c07f8512830582d22af1fb6ba120716999d7826a5a",
+    "ocr_candidates": 2,
+    "access_groups": [
+      "techniciens_robots",
+      "responsables"
+    ]
+  },
+  {
+    "document_id": "kuka_kr_300_2_125",
+    "source": "corpus/documents/famille_robots/KUKA_KR_300-2_125.pdf",
+    "family": "robots_industriels",
+    "pages": 125,
+    "sha256": "5f7500c4db7a0d05afef384a2596e69c4ddca9cb2bf39939debc1127e621e5fa",
+    "ocr_candidates": 0,
+    "access_groups": [
+      "techniciens_robots",
+      "responsables"
+    ]
+  },
+  {
+    "document_id": "kuka_kr_agilus_141",
+    "source": "corpus/documents/famille_robots/KUKA_KR_AGILUS_141.pdf",
+    "family": "robots_industriels",
+    "pages": 141,
+    "sha256": "6f01aea736f3acec42e4af65e78a22c0c10cb94e43f0c1aede47f9368ca79df0",
+    "ocr_candidates": 0,
+    "access_groups": [
+      "techniciens_robots",
+      "responsables"
+    ]
+  },
+  {
+    "document_id": "maniu_112",
+    "source": "corpus/documents/famille_robots/MANIU_112.pdf",
+    "family": "robots_industriels",
+    "pages": 112,
+    "sha256": "fbdf822a1f331c76d9f81ec3759f1ab8a48cd1cd1bdb57b8aa08635e72b79847",
+    "ocr_candidates": 3,
+    "access_groups": [
+      "techniciens_robots",
+      "responsables"
+    ]
+  },
+  {
+    "document_id": "om_generic_online_manual_for_v5",
+    "source": "corpus/documents/famille_robots/OM-Generic_Online-Manual_for_V5.pdf",
+    "family": "robots_industriels",
+    "pages": 31,
+    "sha256": "5d98d0d7c6ccab29421652b660b22435842161ba44e0d3a9589f44db074602f2",
+    "ocr_candidates": 0,
+    "access_groups": [
+      "techniciens_robots",
+      "responsables"
+    ]
+  },
+  {
+    "document_id": "uni_robots_260",
+    "source": "corpus/documents/famille_robots/Uni_Robots_260.pdf",
+    "family": "robots_industriels",
+    "pages": 256,
+    "sha256": "31ee1e892e43c13763a01b6bedf60c87210a3f606e6e9f0414430ac5a5b5375e",
+    "ocr_candidates": 4,
+    "access_groups": [
+      "techniciens_robots",
+      "responsables"
+    ]
+  },
+  {
+    "document_id": "uni_robots_ur15_250",
+    "source": "corpus/documents/famille_robots/Uni_Robots_UR15_250.pdf",
+    "family": "robots_industriels",
+    "pages": 247,
+    "sha256": "d9564e0dfa45b2bf749fbf678140bd88e084ed4edd22cbfb0fceb140c820db08",
+    "ocr_candidates": 0,
+    "access_groups": [
+      "techniciens_robots",
+      "responsables"
+    ]
+  },
+  {
+    "document_id": "uni_robots_ur30_240",
+    "source": "corpus/documents/famille_robots/Uni_Robots_UR30_240.pdf",
+    "family": "robots_industriels",
+    "pages": 238,
+    "sha256": "a261c03679427219e0cee838ab522cdb616b865dafed391bed2604d581a2f854",
+    "ocr_candidates": 0,
+    "access_groups": [
+      "techniciens_robots",
+      "responsables"
+    ]
+  },
+  {
+    "document_id": "uni_robots_ur5e_250",
+    "source": "corpus/documents/famille_robots/Uni_Robots_UR5e_250.pdf",
+    "family": "robots_industriels",
+    "pages": 248,
+    "sha256": "bd4b1ffc57a8ce763fbb0a0f58d79ae968cc10582a88b7259732d9cab7f2bc9b",
+    "ocr_candidates": 0,
+    "access_groups": [
+      "techniciens_robots",
+      "responsables"
+    ]
+  },
+  {
+    "document_id": "air_suspension_report",
+    "source": "corpus/documents/famille_robots/air_suspension_report.pdf",
+    "family": "robots_industriels",
+    "pages": 12,
+    "sha256": "deec18debc14af533545e62b791fdaa4e08afc5d5e68fb3bd769302559587e93",
+    "ocr_candidates": 0,
+    "access_groups": [
+      "techniciens_robots",
+      "responsables"
+    ]
+  },
+  {
+    "document_id": "air_suspension_report_ar",
+    "source": "corpus/documents/famille_robots/air_suspension_report_ar.pdf",
+    "family": "robots_industriels",
+    "pages": 14,
+    "sha256": "4773ef956b61be4bcea25b86b7959deaeb34e7ee2418bf57c4cec35e7c398436",
+    "ocr_candidates": 0,
+    "access_groups": [
+      "techniciens_robots",
+      "responsables"
+    ]
+  },
+  {
+    "document_id": "annexe_vanagon_manual_130",
+    "source": "corpus/documents/famille_robots/annexe_vanagon_manual_130.pdf",
+    "family": "robots_industriels",
+    "pages": 136,
+    "sha256": "3dcba43bf6c5096c25c7bb43410366941f1c3ad6e10f8f6a6d06efe5f5ede341",
+    "ocr_candidates": 2,
+    "access_groups": [
+      "techniciens_robots",
+      "responsables"
+    ]
+  },
+  {
+    "document_id": "annexe_vanagon_manual_130_numbered",
+    "source": "corpus/documents/famille_robots/annexe_vanagon_manual_130_numbered.pdf",
+    "family": "robots_industriels",
+    "pages": 136,
+    "sha256": "333c5707ae37fac6b7ef71ac910ea11701e4462a458f9df075a63587b3ec4cdc",
+    "ocr_candidates": 0,
+    "access_groups": [
+      "techniciens_robots",
+      "responsables"
+    ]
+  },
+  {
+    "document_id": "annexe_vanagon_manual_30",
+    "source": "corpus/documents/famille_robots/annexe_vanagon_manual_30.pdf",
+    "family": "robots_industriels",
+    "pages": 30,
+    "sha256": "1b803289ac92a1590cd6c90a450601106b9ed8be53733ed4b3466d2fb87f381c",
+    "ocr_candidates": 2,
+    "access_groups": [
+      "techniciens_robots",
+      "responsables"
+    ]
+  },
+  {
+    "document_id": "annexe_vanagon_manual_70",
+    "source": "corpus/documents/famille_robots/annexe_vanagon_manual_70.pdf",
+    "family": "robots_industriels",
+    "pages": 70,
+    "sha256": "a8857ff875388809e22e3fe79f1d580e5a5e4f99b13e277e5b07b1565d2282ff",
+    "ocr_candidates": 2,
+    "access_groups": [
+      "techniciens_robots",
+      "responsables"
+    ]
+  },
+  {
+    "document_id": "annexe_vanagon_manual_full",
+    "source": "corpus/documents/famille_robots/annexe_vanagon_manual_full.pdf",
+    "family": "robots_industriels",
+    "pages": 1319,
+    "sha256": "eaf722e54060890479204ec3292182007081565bd98ec50c750e43445fd4c2dd",
+    "ocr_candidates": 2,
+    "access_groups": [
+      "techniciens_robots",
+      "responsables"
+    ]
+  },
+  {
+    "document_id": "annexe_vanagon_manual_single_page",
+    "source": "corpus/documents/famille_robots/annexe_vanagon_manual_single_page.pdf",
+    "family": "robots_industriels",
+    "pages": 1,
+    "sha256": "85afe432a010c5d46db1c265ef55fb38f712612615fbbe13e0e235cfa36aaf88",
+    "ocr_candidates": 0,
+    "access_groups": [
+      "techniciens_robots",
+      "responsables"
+    ]
+  },
+  {
+    "document_id": "e_series_291",
+    "source": "corpus/documents/famille_robots/e_series_291.pdf",
+    "family": "robots_industriels",
+    "pages": 291,
+    "sha256": "cc05fe9d8779718e92fb2d3ad79d60041d32340872e55b3e1d4ff304bf06aefa",
+    "ocr_candidates": 0,
+    "access_groups": [
+      "techniciens_robots",
+      "responsables"
+    ]
+  },
+  {
+    "document_id": "e_series_361",
+    "source": "corpus/documents/famille_robots/e_series_361.pdf",
+    "family": "robots_industriels",
+    "pages": 361,
+    "sha256": "256531f4f8957be25a8b932a8180cdd67152f8908a3656a48ca4434f2e7f69c7",
+    "ocr_candidates": 1,
+    "access_groups": [
+      "techniciens_robots",
+      "responsables"
+    ]
+  },
+  {
+    "document_id": "vehicle_repair_guide",
+    "source": "corpus/documents/famille_robots/vehicle_repair_guide.pdf",
+    "family": "robots_industriels",
+    "pages": 84,
+    "sha256": "e6706ba54ae46a389ba6138ef17718e8ddf5052655593e0d1c27c5c3279551b2",
+    "ocr_candidates": 1,
+    "access_groups": [
+      "techniciens_robots",
+      "responsables"
+    ]
+  }
+]

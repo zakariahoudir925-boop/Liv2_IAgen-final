@@ -1,0 +1,24 @@
+{
+  "corpus_documents": 30,
+  "corpus_pages": 5469,
+  "benchmarks": [
+    {
+      "component": "PyMuPDF text extraction",
+      "status": "executed",
+      "elapsed_seconds": 17.87,
+      "characters": 7354170
+    },
+    {
+      "component": "OCR Tesseract/RapidOCR",
+      "status": "not_executed",
+      "reason": "engine and language packs not installed in delivery environment",
+      "next_step": "install Tesseract or RapidOCR and compare character error rate on annotated pages"
+    },
+    {
+      "component": "text-image encoder",
+      "status": "not_executed",
+      "reason": "no encoder checkpoint installed in delivery environment",
+      "next_step": "benchmark CLIP/SigLIP or equivalent on an annotated image-text set"
+    }
+  ]
+}

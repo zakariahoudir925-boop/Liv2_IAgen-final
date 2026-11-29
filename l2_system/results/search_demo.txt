@@ -1,0 +1,83 @@
+{
+  "query": "code défaut variateur alarme",
+  "group": "techniciens_automatismes",
+  "family": null,
+  "mode": "local_lexical",
+  "results": [
+    {
+      "score": 0.158114,
+      "chunk_id": "siemens_864_p322_c3",
+      "document_id": "siemens_864",
+      "source": "corpus/documents/famille_automatisation/Siemens_864.pdf",
+      "family": "automates_et_variateurs",
+      "page": 322,
+      "modality": "text",
+      "text": "= TRUE. STATUS OUT Word Execution condition code (Default value: 0)",
+      "sha256": "67c7c3ece565202b5b26153d0dd9d4c36c487c6de625ce336e382625ca85d0b8",
+      "access_groups": [
+        "techniciens_automatismes",
+        "responsables"
+      ]
+    },
+    {
+      "score": 0.091287,
+      "chunk_id": "siemens_864_p580_c2",
+      "document_id": "siemens_864",
+      "source": "corpus/documents/famille_automatisation/Siemens_864.pdf",
+      "family": "automates_et_variateurs",
+      "page": 580,
+      "modality": "text",
+      "text": "indicates that the last request was completed without errors. ERROR OUT Bool When TRUE, shows that the last request was completed with errors. Also, when this output is TRUE, the STATUS output will contain related error codes. STATUS OUT Word Error code (Default value: 0)",
+      "sha256": "67c7c3ece565202b5b26153d0dd9d4c36c487c6de625ce336e382625ca85d0b8",
+      "access_groups": [
+        "techniciens_automatismes",
+        "responsables"
+      ]
+    },
+    {
+      "score": 0.083333,
+      "chunk_id": "abb_acs_99_p3_c1",
+      "document_id": "abb_acs_99",
+      "source": "corpus/documents/famille_automatisation/ABB_ACS_99.pdf",
+      "family": "automates_et_variateurs",
+      "page": 3,
+      "modality": "text",
+      "text": "SAMI GS 1 Code: EN 58424714 B GSHBC-UML2A1/EN 1995-03-28/TH V : \\ G S V B C \\ 3 1 5 K W D O K \\ E N Frequency Converters ACS 502-506 37 to 315 kW User's Manual",
+      "sha256": "61938b8008fec82db9a293130c7331da00fdb510431b1ac65ab4a6b2e8db8bd3",
+      "access_groups": [
+        "techniciens_automatismes",
+        "responsables"
+      ]
+    },
+    {
+      "score": 0.080064,
+      "chunk_id": "siemens_864_p284_c3",
+      "document_id": "siemens_864",
+      "source": "corpus/documents/famille_automatisation/Siemens_864.pdf",
+      "family": "automates_et_variateurs",
+      "page": 284,
+      "modality": "text",
+      "text": "the user data to be written (DPWR_DAT). This must be exactly as large as you configured for the selected module with STEP 7. Only the data type Byte is permitted. RET_VAL OUT Int If an error occurs while the function is active, the return value contains an error code.",
+      "sha256": "67c7c3ece565202b5b26153d0dd9d4c36c487c6de625ce336e382625ca85d0b8",
+      "access_groups": [
+        "techniciens_automatismes",
+        "responsables"
+      ]
+    },
+    {
+      "score": 0.079057,
+      "chunk_id": "siemens_864_p681_c2",
+      "document_id": "siemens_864",
+      "source": "corpus/documents/famille_automatisation/Siemens_864.pdf",
+      "family": "automates_et_variateurs",
+      "page": 681,
+      "modality": "text",
+      "text": "CPU. Select the CPU in your project. Use the \"Compare Offline/online\" command to open the \"Compare\" editor. (Access the command either from the \"Tools\" menu or by right-clicking the CPU in your project.) Click in the \"Action\" column for an object to select whether to delete the object, take no action, or download the object to the device. Click the \"Synchronize\" button to load the code blocks.",
+      "sha256": "67c7c3ece565202b5b26153d0dd9d4c36c487c6de625ce336e382625ca85d0b8",
+      "access_groups": [
+        "techniciens_automatismes",
+        "responsables"
+      ]
+    }
+  ]
+}
